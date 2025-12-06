@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magical Greeting Machine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Welcome to the Magical Greeting Machine!</h1>
+
+        <label>Enter your name:</label>
+        <input type="text" id="nameInput">
+
+        <label>Enter a magical word:</label>
+        <input type="text" id="magicInput">
+
+        <button onclick="generateGreeting()">Generate Magical Greeting</button>
+
+        <p id="output"></p>
+    </div>
+
+    <script>
+        function generateGreeting() {
+            let name = document.getElementById("nameInput").value;
+            let word = document.getElementById("magicInput").value;
+
+            if(name === "" || word === ""){
+                document.getElementById("output").innerText = "Please fill in both fields!";
+            } else {
+                document.getElementById("output").innerText = 
+                    "Hello " + name + "! Your magical word is " + word + "!";
+            }
+        }
+    </script>
+
+</body>
+</html>
